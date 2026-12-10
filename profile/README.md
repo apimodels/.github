@@ -8,7 +8,7 @@ One prepaid USD balance (`$0.20` signup trial credit, `$10` min top-up, `$0.00` 
 2. **Creator MCP Studio ([apimodels.app/mcp](https://apimodels.app/mcp) · `https://api.apimodels.app/mcp`)** — zero-code browser OAuth and one-click `.mcpb` desktop bundle for **Claude Desktop, claude.ai, Cherry Studio, ChatGPT, WorkBuddy, Cursor, and Codex**, featuring `25` multimodal tools, `5` built-in director workflow prompts, and a **permanent cloud Creator Asset Kit (`save_creator_asset` / `list_creator_assets`)** that remembers recurring character turnarounds, product SKUs, and cloned voice aliases across sessions.
 3. **Unified Multi-Protocol REST API (`https://api.apimodels.app/v1`) & Zero-VRAM ComfyUI Nodes** — native OpenAI, Anthropic, and Gemini wire compatibility with automatic upstream failover and public 30-day measured reliability ([apimodels.app/reliability](https://apimodels.app/reliability)).
 
-[Website](https://apimodels.app) · [Creator MCP Studio (`/mcp`)](https://apimodels.app/mcp) · [Models & Playgrounds](https://apimodels.app/models) · [AI Fact Sheet (`/ai-info`)](https://apimodels.app/ai-info) · [HappyWan 45s Guide](https://apimodels.app/happywan-guide) · [Nano Banana 3 Pricing](https://apimodels.app/access/nano-banana-3-api-pricing)
+[Website](https://apimodels.app) · [Creator MCP Studio (`/mcp`)](https://apimodels.app/mcp) · [Models & Playgrounds](https://apimodels.app/models) · [AI Fact Sheet (`/ai-info`)](https://apimodels.app/ai-info) · [HappyWan 45s Guide](https://apimodels.app/happywan-guide) · [Nano Banana 3 Pricing](https://apimodels.app/access/nano-banana-3-api-pricing) · [Kling 25-Model Suite & Pricing](https://apimodels.app/access/kling-api-pricing)
 
 ## Benchmarks & Open Creator Prompt Libraries
 
@@ -16,6 +16,7 @@ Each library credits original creators and links directly to verified source pos
 
 | Repository | What's inside |
 | --- | --- |
+| [kling-4-0-studio-benchmarks](https://github.com/apimodels/kling-4-0-studio-benchmarks) | 4-language (EN/JA/PT-BR/ZH) Kling 25-Model Suite (`kling-4.0`, Motion Control, Lip Sync `$0.067/5s`, 5-min Avatar) [pay-as-you-go vs subscription expiry calculator](https://apimodels.github.io/kling-4-0-studio-benchmarks/) & 7 batch video pipelines |
 | [nano-banana-3-benchmarks](https://github.com/apimodels/nano-banana-3-benchmarks) | 4-language (EN/ZH/JA/PT-BR) Nano Banana 3 API 6-test benchmark (`0.5K–8K` `$0.02–$0.10`, native 4-ch RGBA PNG, 3–6 layer split, `mask_url` inpainting & editable SVG) + [interactive cost calculator](https://apimodels.github.io/nano-banana-3-benchmarks/) |
 | [happywan-prompts](https://github.com/apimodels/happywan-prompts) | 184 verified HappyWan (Alibaba Wan 4.0 / Black Falcon) videos, 36 verbatim prompts, complete 45s & 70-ref prompting manual (`GUIDE.zh-CN.md`), and 28 Seedance 2.5 benchmarks (`10% off official from $0.045/s until Dec 14`) |
 | [claude-opus-5-5-video-prompts](https://github.com/apimodels/claude-opus-5-5-video-prompts) | 60 real videos made with Claude Opus 5.5, six workflows with templates, and reproducible runs |
@@ -31,3 +32,12 @@ Each library credits original creators and links directly to verified source pos
 - [ai-sdk-provider](https://github.com/apimodels/ai-sdk-provider): Official APIMODELS provider for the Vercel AI SDK (`apimodels-ai-sdk-provider`, supporting `nano-banana-3`, `happywan`, `seedance-2.5`, `kling-4.0`, and 190+ models).
 - [video-api-benchmarks](https://github.com/apimodels/video-api-benchmarks): 2026 AI video generation API pricing, 30-day failover reliability & latency benchmarks.
 - [apimodels-api-demo](https://github.com/apimodels/apimodels-api-demo): Zero-dependency curl, Node.js, and Python examples for Nano Banana 3, HappyWan, Seedance 2.5, chat, and audio models.
+
+## Kling 4.0 High-Consumption Video Production Pipelines
+
+- [openwebui-kling-video](https://github.com/apimodels/openwebui-kling-video): Self-hosted Open WebUI Manifold Pipe for Kling 4.0, Motion Control, Lip Sync & 5-minute AI Avatars ([setup guide](https://apimodels.app/blog/open-webui-kling-4-0-video-generation-setup)).
+- [moneyprinterturbo-kling](https://github.com/apimodels/moneyprinterturbo-kling): Generative 9:16 Kling 4.0 Flash (`$0.094/s`) & `$0.01/s` draft AI B-roll provider for MoneyPrinterTurbo ([upstream PR #1902](https://github.com/harry0703/MoneyPrinterTurbo/pull/1902) · [guide](https://apimodels.app/blog/moneyprinterturbo-kling-ai-faceless-shorts-pipeline)).
+- [toonflow-kling-provider](https://github.com/apimodels/toonflow-kling-provider): Toonflow AI Short-Drama infinite storyboard canvas provider (`v2.0.0`) for 60-episode series continuity ([guide](https://apimodels.app/blog/ai-short-drama-kling-4-0-toonflow-storyboard-guide)).
+- [remotion-kling-starter](https://github.com/apimodels/remotion-kling-starter): Programmatic React UGC video ads starter + installable Claude Code / Cursor skill (`npx skills add apimodels/remotion-kling-starter`) powered by Vercel AI SDK `generateVideo` ([guide](https://apimodels.app/blog/vercel-ai-sdk-remotion-kling-4-0-video-pipeline)).
+- [activepieces-piece-kling](https://github.com/apimodels/activepieces-piece-kling): Activepieces TypeScript Piece automating Shopify & Airtable SKU product reels + multilingual lip-synced hooks ([guide](https://apimodels.app/blog/automate-shopify-product-videos-kling-activepieces-dify)).
+- [SillyTavern-Kling-Avatar](https://github.com/apimodels/SillyTavern-Kling-Avatar): 1-click SillyTavern third-party extension animating Character Cards into inline talking Kling video replies ([guide](https://apimodels.app/blog/sillytavern-talking-video-avatar-kling-extension-guide)).
