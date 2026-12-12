@@ -10,6 +10,15 @@ One prepaid USD balance (`$0.20` signup trial credit, `$10` min top-up, `$0.00` 
 
 [Website](https://apimodels.app) · [Creator MCP Studio (`/mcp`)](https://apimodels.app/mcp) · [Models & Playgrounds](https://apimodels.app/models) · [AI Fact Sheet (`/ai-info`)](https://apimodels.app/ai-info) · [HappyWan 45s Guide](https://apimodels.app/happywan-guide) · [Nano Banana 3 Pricing](https://apimodels.app/access/nano-banana-3-api-pricing) · [Kling 25-Model Suite & Pricing](https://apimodels.app/access/kling-api-pricing)
 
+## New (Dec 12, 2026): GPT-6.3 Astra (`gpt-6.3-astra`) — 50% Below Official List ($4 / $20, $0.20 Cached)
+
+- **GPT-6.3 Astra Model & Playground (`$4.00 / $20.00` per 1M, 1.05M context):** https://apimodels.app/models/gpt-6.3-astra
+- **Interactive Per-Task Cost & >272K Context Calculator:** https://apimodels.github.io/gpt-6-3-astra-benchmarks/
+- **Open 18-Case Developer Benchmark Dataset & Conductor Kit:** https://github.com/apimodels/gpt-6-3-astra-benchmarks
+- **First-48h Developer Reviews & MergeReady-Bench Analysis:** https://apimodels.app/blog/gpt-6-3-astra-developer-reviews-coding-benchmarks
+- **GPT-6.3 Astra vs Claude Opus 5.5, Fable 5.2 & Gemini 4 Neon:** https://apimodels.app/blog/gpt-6-3-astra-vs-claude-opus-5-5-fable-5-2-gemini-4-neon
+- **Cursor, Codex CLI & OpenAI SDK Drop-In Guide:** https://apimodels.app/blog/gpt-6-3-astra-api-pricing-cursor-codex-migration-guide
+
 ## Benchmarks & Open Creator Prompt Libraries
 
 Each library credits original creators and links directly to verified source posts, with playable web galleries on `apimodels.app` and GitHub Pages:
