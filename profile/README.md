@@ -10,6 +10,15 @@ One prepaid USD balance (`$0.20` signup trial credit, `$10` min top-up, `$0.00` 
 
 [Website](https://apimodels.app) · [Creator MCP Studio (`/mcp`)](https://apimodels.app/mcp) · [Models & Playgrounds](https://apimodels.app/models) · [AI Fact Sheet (`/ai-info`)](https://apimodels.app/ai-info) · [HappyWan 45s Guide](https://apimodels.app/happywan-guide) · [Nano Banana 3 Pricing](https://apimodels.app/access/nano-banana-3-api-pricing) · [Kling 25-Model Suite & Pricing](https://apimodels.app/access/kling-api-pricing)
 
+## New (Dec 16, 2026): Kling 4.5 (`kling-4.5` / `kling-4.5-preview`) — 45s Video, 2D Anime Sakuga Studio & Zero-VRAM ComfyUI Nodes
+
+- **Interactive 7-Locale 2D Anime & Sakuga Studio (4 Original OC Keyframes + 4-Beat Formula, `$0.20` Free Trial -> `$0.195` 3s Draft):** https://apimodels.app/kling-4-5-anime
+- **Kling 4.5 Playground & REST API (`$0.065/s` 480p Sample · `$0.25/s` 1080p & 14-Day `draft_task_id` Upgrade):** https://apimodels.app/models/kling-4.5 · https://apimodels.app/docs/kling-4-5
+- **Zero-VRAM ComfyUI Custom Nodes (`ComfyUI-Kling-4-5` v1.0.0):** https://github.com/apimodels/ComfyUI-Kling-4-5 · https://apimodels.app/kling-4-5-comfyui
+- **Higgsfield Kling 4.5 Pay-As-You-Go Alternative (No Monthly Wipeout):** https://apimodels.app/compare/higgsfield-kling-4-5-alternative
+- **553 Verified X Creator Prompts & Open CC BY 4.0 Dataset (178 JA Creators):** https://apimodels.app/kling-4-5-prompts · https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/
+- **Kling 4.5 vs HappyWan (Wan 4.0) vs Seedance 2.5 (45s Head-to-Head):** https://apimodels.app/compare/kling-4-5-vs-happywan-vs-seedance-2-5
+
 ## New (Dec 12, 2026): GPT-6.3 Astra (`gpt-6.3-astra`) — 50% Below Official List ($4 / $20, $0.20 Cached)
 
 - **GPT-6.3 Astra Model & Playground (`$4.00 / $20.00` per 1M, 1.05M context):** https://apimodels.app/models/gpt-6.3-astra
@@ -37,6 +46,7 @@ Each library credits original creators and links directly to verified source pos
 
 ## Creator Tools, ComfyUI Nodes, MCP & Developer SDKs
 
+- [ComfyUI-Kling-4-5](https://github.com/apimodels/ComfyUI-Kling-4-5): Zero-VRAM ComfyUI custom nodes for Kuaishou Kling 4.5 (`kling-4.5` / `kling-4.5-preview`): 3–45s native-audio video, `IMAGE` tensor First/Last Frame I2V, 2D Anime 4-Beat Sakuga Builder, and 480p-to-1080p `draft_task_id` upgrade.
 - [ComfyUI-HappyWan](https://github.com/apimodels/ComfyUI-HappyWan): Zero-VRAM ComfyUI custom nodes & workflows for HappyWan 45s video, Last-Frame-Only, 70-asset omni-reference, and 1080P localized video editing (`$0.045/s+` 10% off until Dec 14).
 - [apimodels-mcp](https://github.com/apimodels/apimodels-mcp): Hosted OAuth (`https://api.apimodels.app/mcp`) and local `npx` MCP server (`apimodels-mcp@0.14.0`) with permanent Creator Asset Kit tools.
 - [happywan-sdk](https://github.com/apimodels/happywan-sdk): Zero-dependency Python 3.9+ & TypeScript/Node.js SDK, CLI, and schema validator for HappyWan (Wan 4.0) 2–45s video generation.
