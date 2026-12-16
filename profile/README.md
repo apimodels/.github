@@ -14,6 +14,7 @@ One prepaid USD balance (`$0.20` signup trial credit, `$10` min top-up, `$0.00` 
 
 - **Interactive 7-Locale 2D Anime & Sakuga Studio (4 Original OC Keyframes + 4-Beat Formula, `$0.20` Free Trial -> `$0.195` 3s Draft):** https://apimodels.app/kling-4-5-anime
 - **Kling 4.5 Playground & REST API (`$0.065/s` 480p Sample · `$0.25/s` 1080p & 14-Day `draft_task_id` Upgrade):** https://apimodels.app/models/kling-4.5 · https://apimodels.app/docs/kling-4-5
+- **Next.js 15 AI Anime & Animation SaaS Starter (`draft_task_id` Two-Stage Billing + Multi-Model Router, MIT):** https://github.com/apimodels/nextjs-kling-4-5-anime-saas-starter · [Toonflow v3.0.0 Provider](https://github.com/apimodels/toonflow-kling-provider)
 - **Zero-VRAM ComfyUI Custom Nodes (`ComfyUI-Kling-4-5` v1.0.0):** https://github.com/apimodels/ComfyUI-Kling-4-5 · https://apimodels.app/kling-4-5-comfyui
 - **Higgsfield Kling 4.5 Pay-As-You-Go Alternative (No Monthly Wipeout):** https://apimodels.app/compare/higgsfield-kling-4-5-alternative
 - **553 Verified X Creator Prompts & Open CC BY 4.0 Dataset (178 JA Creators):** https://apimodels.app/kling-4-5-prompts · https://apimodels.github.io/kling-4-0-studio-benchmarks/kling-4-5-prompts/
